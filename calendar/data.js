@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-11-30 12:11",
+  "asOf": "2026-12-01 19:45",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -34,7 +34,7 @@ window.FF_CAL = {
       "impact": "med",
       "name": "ISM Manufacturing PMI",
       "actual": "",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5"
     },
     {
@@ -44,7 +44,7 @@ window.FF_CAL = {
       "impact": "med",
       "name": "JOLTS Job Openings",
       "actual": "",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M"
     },
     {
@@ -84,7 +84,7 @@ window.FF_CAL = {
       "impact": "high",
       "name": "Non-Farm Employment Change",
       "actual": "",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K"
     },
     {
@@ -104,7 +104,7 @@ window.FF_CAL = {
       "impact": "med",
       "name": "Prelim UoM Consumer Sentiment",
       "actual": "",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0"
     },
     {
