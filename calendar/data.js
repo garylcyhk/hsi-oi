@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-01 19:45",
+  "asOf": "2026-12-03 02:12",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -84,7 +84,7 @@ window.FF_CAL = {
       "impact": "high",
       "name": "Non-Farm Employment Change",
       "actual": "",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
