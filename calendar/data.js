@@ -1,12 +1,11 @@
 window.FF_CAL = {
-  "asOf": "2026-12-06 11:55",
+  "asOf": "2026-12-07 04:40",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
-  "rangeLabel": "11-30–12-04 本週 · 自動更新",
+  "rangeLabel": "12-08–12-12 本週 · 自動更新",
   "note": "每日自動更新本週（FF this-week JSON）。下週會在週日／一換週後出現。精選 USD/CNY/JPY/HKD/AUD 中高影響。",
-  "lastWeek": [],
-  "thisWeek": [
+  "lastWeek": [
     {
       "date": "2026-11-30",
       "time": "09:05",
@@ -116,6 +115,128 @@ window.FF_CAL = {
       "actual": "",
       "forecast": "—",
       "previous": "4.3%"
+    }
+  ],
+  "thisWeek": [
+    {
+      "date": "2026-12-08",
+      "time": "11:30",
+      "ccy": "AUD",
+      "impact": "high",
+      "name": "Cash Rate",
+      "actual": "",
+      "forecast": "4.85%",
+      "previous": "4.85%"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "11:30",
+      "ccy": "AUD",
+      "impact": "high",
+      "name": "RBA Rate Statement",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "12:30",
+      "ccy": "AUD",
+      "impact": "high",
+      "name": "RBA Press Conference",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "03:00",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "Federal Funds Rate",
+      "actual": "",
+      "forecast": "4.25%",
+      "previous": "4.00%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "03:00",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "FOMC Economic Projections",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "03:00",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "FOMC Statement",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "03:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "FOMC Press Conference",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "Core CPI m/m",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "Core CPI y/y",
+      "actual": "",
+      "forecast": "2.9%",
+      "previous": "2.6%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "CPI m/m",
+      "actual": "",
+      "forecast": "-0.1%",
+      "previous": "0.4%"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "CPI y/y",
+      "actual": "",
+      "forecast": "3.7%",
+      "previous": "3.7%"
+    },
+    {
+      "date": "2026-12-12",
+      "time": "03:00",
+      "ccy": "USD",
+      "impact": "med",
+      "name": "FOMC Member Waller Speaks",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
     }
   ]
 };
