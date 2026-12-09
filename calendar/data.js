@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-08 16:10",
+  "asOf": "2026-12-09 15:39",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -144,6 +144,16 @@ window.FF_CAL = {
       "ccy": "AUD",
       "impact": "high",
       "name": "RBA Press Conference",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "22:30",
+      "ccy": "USD",
+      "impact": "med",
+      "name": "Treasury Sec Bessent Speaks",
       "actual": "",
       "forecast": "—",
       "previous": "—"
