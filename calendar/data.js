@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-14 18:42",
+  "asOf": "2026-12-16 00:46",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -24,7 +24,7 @@ window.FF_CAL = {
       "impact": "high",
       "name": "PPI m/m",
       "actual": "",
-      "forecast": "-0.2%",
+      "forecast": "-0.1%",
       "previous": "0.3%"
     },
     {
@@ -54,7 +54,7 @@ window.FF_CAL = {
       "impact": "high",
       "name": "Employment Change",
       "actual": "",
-      "forecast": "20.5K",
+      "forecast": "23.0K",
       "previous": "-43.5K"
     },
     {
@@ -74,7 +74,7 @@ window.FF_CAL = {
       "impact": "med",
       "name": "Philly Fed Manufacturing Index",
       "actual": "",
-      "forecast": "11.8",
+      "forecast": "12.3",
       "previous": "6.3"
     },
     {
