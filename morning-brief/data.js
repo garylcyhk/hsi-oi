@@ -4,20 +4,20 @@
    Missing feeds stay empty with 未能核實／未更新. Never invents walls or prices.
 */
 window.MORNING_BRIEF = {
-  "asOf": "2026-12-16 20:12",
-  "sessionDate": "2026-12-16",
-  "usSessionDate": "2026-12-14",
-  "expectedOiDate": "2026-12-15",
+  "asOf": "2026-12-17 15:01",
+  "sessionDate": "2026-12-17",
+  "usSessionDate": "2026-12-16",
+  "expectedOiDate": "2026-12-16",
   "tz": "HKT",
   "title": "香港早晨 · 美股收市／小恒早盤",
   "disclaimer": "研究用，非買賣建議。牆與街貨為對沖地圖，不構成投資建議。",
   "pipeline": "GitHub Action 平日 09:00 HKT（cron 0 1 * * 1-5）由 scripts/update_morning_brief.py 寫入 morning-brief/data.js。",
   "closed": false,
-  "oneLiner": "恒指認購牆 25000 · 認沽牆 20000",
+  "oneLiner": "標普 +1.17% · VIX 23.77 · 恒指認購牆 25000 · 認沽牆 20000 · 小恒認購牆 22600",
   "us": {
-    "ok": false,
-    "stale": true,
-    "asOf": "2026-12-14",
+    "ok": true,
+    "stale": false,
+    "asOf": "2026-12-16",
     "source": "https://query1.finance.yahoo.com/v8/finance/chart",
     "sourceNote": "Yahoo Finance 日線收市（美東日期）",
     "items": [
@@ -25,36 +25,36 @@ window.MORNING_BRIEF = {
         "symbol": "^GSPC",
         "name": "標普 S&P 500",
         "ok": true,
-        "stale": true,
-        "last": 6984.5801,
-        "prev": 7066.1699,
-        "chg": -81.5898,
-        "pct": -1.15,
-        "date": "2026-12-14",
+        "stale": false,
+        "last": 6974.0801,
+        "prev": 6893.46,
+        "chg": 80.6201,
+        "pct": 1.17,
+        "date": "2026-12-16",
         "kind": "%"
       },
       {
         "symbol": "^DJI",
         "name": "道指 Dow",
         "ok": true,
-        "stale": true,
-        "last": 48499.5508,
-        "prev": 48993.8789,
-        "chg": -494.3281,
-        "pct": -1.01,
-        "date": "2026-12-14",
+        "stale": false,
+        "last": 47916.4219,
+        "prev": 47713.5117,
+        "chg": 202.9102,
+        "pct": 0.43,
+        "date": "2026-12-16",
         "kind": "%"
       },
       {
         "symbol": "^IXIC",
         "name": "納指 Nasdaq",
         "ok": true,
-        "stale": true,
-        "last": 23308.75,
-        "prev": 23587.9609,
-        "chg": -279.2109,
-        "pct": -1.18,
-        "date": "2026-12-14",
+        "stale": false,
+        "last": 23448.5,
+        "prev": 23106.4297,
+        "chg": 342.0703,
+        "pct": 1.48,
+        "date": "2026-12-16",
         "kind": "%"
       },
       {
@@ -62,10 +62,10 @@ window.MORNING_BRIEF = {
         "name": "VIX",
         "ok": true,
         "stale": false,
-        "last": 24.58,
-        "prev": 24.61,
-        "chg": -0.03,
-        "pct": -0.12,
+        "last": 23.77,
+        "prev": 25.4,
+        "chg": -1.63,
+        "pct": -6.42,
         "date": "2026-12-16",
         "kind": "pt"
       },
@@ -74,58 +74,58 @@ window.MORNING_BRIEF = {
         "name": "WTI 原油",
         "ok": true,
         "stale": false,
-        "last": 77.02,
-        "prev": 76.08,
-        "chg": 0.94,
-        "pct": 1.24,
-        "date": "2026-12-16",
+        "last": 79.78,
+        "prev": 78.34,
+        "chg": 1.44,
+        "pct": 1.84,
+        "date": "2026-12-17",
         "kind": "%"
       },
       {
         "symbol": "^TNX",
         "name": "美10年期債 Yahoo ^TNX",
         "ok": true,
-        "stale": true,
-        "last": 4.859,
-        "prev": 4.883,
-        "chg": -0.024,
-        "pct": -0.49,
-        "date": "2026-12-14",
+        "stale": false,
+        "last": 4.895,
+        "prev": 4.839,
+        "chg": 0.056,
+        "pct": 1.16,
+        "date": "2026-12-16",
         "kind": "raw"
       }
     ],
-    "status": "未能核實／未更新"
+    "status": null
   },
   "hsi": {
     "ok": true,
     "stale": false,
     "status": null,
     "label": "恒指期權 HSI",
-    "date": "2026-12-15",
-    "sourceUrl": "https://www.hkex.com.hk/chi/stat/dmstat/dayrpt/hsioc261215.htm",
+    "date": "2026-12-16",
+    "sourceUrl": "https://www.hkex.com.hk/chi/stat/dmstat/dayrpt/hsioc261216.htm",
     "frontMonth": "2026-12",
     "nextMonth": "2027-01",
-    "callOI": 33349,
-    "putOI": 41664,
-    "callOIChange": 291,
-    "putOIChange": 91,
-    "callPct": 44.5,
-    "putPct": 55.5,
-    "totalOI": 75013,
-    "totalOIChange": 382,
-    "pcRatio": 1.25,
-    "settle": 22155,
-    "settleChange": -140,
+    "callOI": 33458,
+    "putOI": 43164,
+    "callOIChange": 109,
+    "putOIChange": 1500,
+    "callPct": 43.7,
+    "putPct": 56.3,
+    "totalOI": 76622,
+    "totalOIChange": 1609,
+    "pcRatio": 1.29,
+    "settle": 21942,
+    "settleChange": -213,
     "callWalls": [
       {
         "strike": 25000,
         "oi": 3178,
-        "oiChange": -5
+        "oiChange": 0
       },
       {
         "strike": 24600,
-        "oi": 2386,
-        "oiChange": 0
+        "oi": 2383,
+        "oiChange": -3
       },
       {
         "strike": 29000,
@@ -140,45 +140,111 @@ window.MORNING_BRIEF = {
       {
         "strike": 27000,
         "oi": 1739,
-        "oiChange": -1
+        "oiChange": 0
       }
     ],
     "putWalls": [
       {
         "strike": 20000,
-        "oi": 3513,
-        "oiChange": -32
+        "oi": 3495,
+        "oiChange": -18
       },
       {
         "strike": 22600,
         "oi": 2675,
-        "oiChange": -3
+        "oiChange": 0
       },
       {
         "strike": 17000,
-        "oi": 2512,
-        "oiChange": 20
+        "oi": 2511,
+        "oiChange": -1
       },
       {
         "strike": 23000,
-        "oi": 2279,
-        "oiChange": -89
+        "oi": 2171,
+        "oiChange": -108
       },
       {
-        "strike": 21000,
-        "oi": 1566,
-        "oiChange": 75
+        "strike": 22800,
+        "oi": 1506,
+        "oiChange": 7
       }
     ]
   },
   "mini": {
-    "ok": false,
-    "stale": true,
-    "date": "2026-12-11",
+    "ok": true,
+    "stale": false,
+    "status": null,
     "label": "小型恒指 Mini-HSI",
-    "status": "未能核實／未更新",
-    "sourceUrl": "https://www.hkex.com.hk/chi/stat/dmstat/dayrpt/mhioc261211.htm",
-    "note": "最新檔為 2026-12-11，預期 2026-12-15"
+    "date": "2026-12-16",
+    "sourceUrl": "https://www.hkex.com.hk/chi/stat/dmstat/dayrpt/mhioc261216.htm",
+    "frontMonth": "2026-12",
+    "nextMonth": "2027-01",
+    "callOI": 21991,
+    "putOI": 24753,
+    "callOIChange": 420,
+    "putOIChange": 203,
+    "callPct": 47.0,
+    "putPct": 53.0,
+    "totalOI": 46744,
+    "totalOIChange": 623,
+    "pcRatio": 1.13,
+    "settle": 21942,
+    "settleChange": -213,
+    "callWalls": [
+      {
+        "strike": 22600,
+        "oi": 1419,
+        "oiChange": 9
+      },
+      {
+        "strike": 23000,
+        "oi": 1280,
+        "oiChange": 11
+      },
+      {
+        "strike": 24600,
+        "oi": 1205,
+        "oiChange": 0
+      },
+      {
+        "strike": 26000,
+        "oi": 1017,
+        "oiChange": 1
+      },
+      {
+        "strike": 24000,
+        "oi": 963,
+        "oiChange": -17
+      }
+    ],
+    "putWalls": [
+      {
+        "strike": 22600,
+        "oi": 2605,
+        "oiChange": -6
+      },
+      {
+        "strike": 23000,
+        "oi": 2290,
+        "oiChange": -1
+      },
+      {
+        "strike": 22400,
+        "oi": 1714,
+        "oiChange": -27
+      },
+      {
+        "strike": 23400,
+        "oi": 1193,
+        "oiChange": -5
+      },
+      {
+        "strike": 21000,
+        "oi": 1043,
+        "oiChange": 146
+      }
+    ]
   },
   "cbbc": {
     "ok": false,
@@ -201,123 +267,133 @@ window.MORNING_BRIEF = {
         "url": "https://warrants.ubs.com/en/cbbc/index-cbbc-outstanding"
       }
     ],
-    "note": "最新街貨欄 2026-10-27，預期 2026-12-15"
+    "note": "最新街貨欄 2026-10-27，預期 2026-12-16"
   },
   "stocks": {
     "ok": true,
     "stale": false,
-    "date": "2026-12-15",
-    "sourceUrl": "https://www.hkex.com.hk/eng/stat/dmstat/dayrpt/dqe261215.htm",
+    "date": "2026-12-16",
+    "sourceUrl": "https://www.hkex.com.hk/eng/stat/dmstat/dayrpt/dqe261216.htm",
     "status": null,
     "items": [
       {
         "hkats": "TCH",
         "code": "00700",
         "name": "騰訊 Tencent",
-        "close": 345.4,
-        "volume": 51564,
-        "callOI": 1338415,
-        "putOI": 867171,
+        "close": 342.4,
+        "volume": 86201,
+        "callOI": 1348521,
+        "putOI": 844492,
         "callWall": 360.0,
         "putWall": 345.0,
-        "reason": "收市 345.4 · 認購牆 360.0 OI 2622 · 距認購牆 14.6 · 認沽牆 345.0 OI 4044 · 距認沽牆 0.4 · 成交 51564"
+        "reason": "收市 342.4 · 認購牆 360.0 OI 2630 · 距認購牆 17.6 · 認沽牆 345.0 OI 4022 · 距認沽牆 -2.6 · 成交 86201"
       },
       {
         "hkats": "ALB",
         "code": "09988",
         "name": "阿里巴巴 Alibaba",
-        "close": 83.75,
-        "volume": 57691,
-        "callOI": 967673,
-        "putOI": 932464,
-        "callWall": 89.0,
+        "close": 82.1,
+        "volume": 44436,
+        "callOI": 974218,
+        "putOI": 908557,
+        "callWall": 84.0,
         "putWall": 80.0,
-        "reason": "收市 83.75 · 認購牆 89.0 OI 1990 · 距認購牆 5.25 · 認沽牆 80.0 OI 1157 · 距認沽牆 3.75 · 成交 57691"
+        "reason": "收市 82.1 · 認購牆 84.0 OI 1416 · 距認購牆 1.9 · 認沽牆 80.0 OI 1064 · 距認沽牆 2.1 · 成交 44436"
       },
       {
         "hkats": "MIU",
         "code": "01810",
         "name": "小米 Xiaomi",
-        "close": 25.1,
-        "volume": 98749,
-        "callOI": 588232,
-        "putOI": 519827,
+        "close": 24.64,
+        "volume": 49916,
+        "callOI": 587936,
+        "putOI": 517337,
         "callWall": 25.0,
-        "putWall": 25.0,
-        "reason": "收市 25.1 · 認購牆 25.0 OI 2042 · 距認購牆 -0.1 · 認沽牆 25.0 OI 502 · 距認沽牆 0.1 · 成交 98749"
+        "putWall": 23.0,
+        "reason": "收市 24.64 · 認購牆 25.0 OI 2243 · 距認購牆 0.36 · 認沽牆 23.0 OI 647 · 距認沽牆 1.64 · 成交 49916"
       },
       {
         "hkats": "MET",
         "code": "03690",
         "name": "美團 Meituan",
-        "close": 70.45,
-        "volume": 14495,
-        "callOI": 463190,
-        "putOI": 467636,
-        "callWall": 75.0,
+        "close": 68.95,
+        "volume": 34863,
+        "callOI": 467554,
+        "putOI": 468625,
+        "callWall": 70.0,
         "putWall": 69.0,
-        "reason": "收市 70.45 · 認購牆 75.0 OI 633 · 距認購牆 4.55 · 認沽牆 69.0 OI 244 · 距認沽牆 1.45 · 成交 14495"
+        "reason": "收市 68.95 · 認購牆 70.0 OI 799 · 距認購牆 1.05 · 認沽牆 69.0 OI 286 · 距認沽牆 -0.05 · 成交 34863"
       },
       {
         "hkats": "HEX",
         "code": "00388",
         "name": "港交所 HKEX",
-        "close": 353.6,
-        "volume": 14262,
-        "callOI": 221508,
-        "putOI": 171899,
+        "close": 351.6,
+        "volume": 9359,
+        "callOI": 223101,
+        "putOI": 166174,
         "callWall": 360.0,
         "putWall": 350.0,
-        "reason": "收市 353.6 · 認購牆 360.0 OI 630 · 距認購牆 6.4 · 認沽牆 350.0 OI 667 · 距認沽牆 3.6 · 成交 14262"
+        "reason": "收市 351.6 · 認購牆 360.0 OI 625 · 距認購牆 8.4 · 認沽牆 350.0 OI 636 · 距認沽牆 1.6 · 成交 9359"
       },
       {
         "hkats": "KST",
         "code": "01024",
         "name": "快手 Kuaishou",
-        "close": 21.46,
-        "volume": 10790,
-        "callOI": 329318,
-        "putOI": 207865,
+        "close": 21.2,
+        "volume": 7472,
+        "callOI": 330839,
+        "putOI": 207810,
         "callWall": 22.0,
         "putWall": 21.0,
-        "reason": "收市 21.46 · 認購牆 22.0 OI 2013 · 距認購牆 0.54 · 認沽牆 21.0 OI 400 · 距認沽牆 0.46 · 成交 10790"
+        "reason": "收市 21.2 · 認購牆 22.0 OI 2061 · 距認購牆 0.8 · 認沽牆 21.0 OI 379 · 距認沽牆 0.2 · 成交 7472"
       }
     ]
   },
   "calendar": {
     "ok": true,
-    "asOf": "2026-12-16 18:11",
+    "asOf": "2026-12-17 11:14",
     "source": "https://www.forexfactory.com/calendar",
     "items": [
       {
-        "date": "2026-12-16",
-        "time": "21:30",
-        "ccy": "USD",
+        "date": "2026-12-17",
+        "time": "08:30",
+        "ccy": "AUD",
         "impact": "high",
-        "name": "Core Retail Sales m/m",
+        "name": "Employment Change",
         "actual": "",
-        "forecast": "-0.1%",
-        "previous": "0.6%"
+        "forecast": "21.5K",
+        "previous": "-43.5K"
       },
       {
-        "date": "2026-12-16",
+        "date": "2026-12-17",
+        "time": "08:30",
+        "ccy": "AUD",
+        "impact": "high",
+        "name": "Unemployment Rate",
+        "actual": "",
+        "forecast": "4.9%",
+        "previous": "4.9%"
+      },
+      {
+        "date": "2026-12-17",
         "time": "21:30",
         "ccy": "USD",
-        "impact": "high",
-        "name": "Retail Sales m/m",
+        "impact": "med",
+        "name": "Philly Fed Manufacturing Index",
         "actual": "",
-        "forecast": "0.0%",
-        "previous": "0.2%"
+        "forecast": "12.3",
+        "previous": "6.3"
       }
     ],
     "status": null
   },
   "implications": [
-    "牆、街貨與隔夜僅作地圖與濾鏡，不構成方向或進場訊號。"
+    "牆、街貨與隔夜僅作地圖與濾鏡，不構成方向或進場訊號。",
+    "隔夜標普上升超過 0.8%，開市或有跳空；先讀牆位，不追第一跳。",
+    "小恒牆位已核實，與恒指一併讀，不因單一牆位預測開市方向。"
   ],
   "missing": [
-    "美股隔夜：未能核實／未更新",
-    "小恒期權：未能核實／未更新（最新檔為 2026-12-11，預期 2026-12-15）",
-    "牛熊街貨：未能核實／未更新（最新街貨欄 2026-10-27，預期 2026-12-15）"
+    "牛熊街貨：未能核實／未更新（最新街貨欄 2026-10-27，預期 2026-12-16）"
   ]
 };
