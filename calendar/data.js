@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-18 10:16",
+  "asOf": "2026-12-19 10:05",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -79,7 +79,7 @@ window.FF_CAL = {
     },
     {
       "date": "2026-12-18",
-      "time": "11:30",
+      "time": "10:53",
       "ccy": "JPY",
       "impact": "high",
       "name": "BOJ Policy Rate",
@@ -89,7 +89,7 @@ window.FF_CAL = {
     },
     {
       "date": "2026-12-18",
-      "time": "11:30",
+      "time": "10:53",
       "ccy": "JPY",
       "impact": "high",
       "name": "Monetary Policy Statement",
