@@ -1,12 +1,11 @@
 window.FF_CAL = {
-  "asOf": "2026-12-20 09:54",
+  "asOf": "2026-12-21 01:24",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
-  "rangeLabel": "12-15–12-18 本週 · 自動更新",
+  "rangeLabel": "12-22–12-25 本週 · 自動更新",
   "note": "每日自動更新本週（FF this-week JSON）。下週會在週日／一換週後出現。精選 USD/CNY/JPY/HKD/AUD 中高影響。",
-  "lastWeek": [],
-  "thisWeek": [
+  "lastWeek": [
     {
       "date": "2026-12-15",
       "time": "21:30",
@@ -126,6 +125,68 @@ window.FF_CAL = {
       "actual": "",
       "forecast": "—",
       "previous": "3.5%"
+    }
+  ],
+  "thisWeek": [
+    {
+      "date": "2026-12-22",
+      "time": "23:00",
+      "ccy": "USD",
+      "impact": "med",
+      "name": "CB Consumer Confidence",
+      "actual": "",
+      "forecast": "101.6",
+      "previous": "103.3"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "Core PCE Price Index m/m",
+      "actual": "",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "high",
+      "name": "Final GDP q/q",
+      "actual": "",
+      "forecast": "4.3%",
+      "previous": "4.3%"
+    },
+    {
+      "date": "2026-12-23",
+      "time": "21:30",
+      "ccy": "USD",
+      "impact": "med",
+      "name": "Final GDP Price Index q/q",
+      "actual": "",
+      "forecast": "1.9%",
+      "previous": "1.9%"
+    },
+    {
+      "date": "2026-12-24",
+      "time": "09:05",
+      "ccy": "JPY",
+      "impact": "high",
+      "name": "BOJ Gov Ueda Speaks",
+      "actual": "",
+      "forecast": "—",
+      "previous": "—"
+    },
+    {
+      "date": "2026-12-25",
+      "time": "07:30",
+      "ccy": "JPY",
+      "impact": "med",
+      "name": "Tokyo Core CPI y/y",
+      "actual": "",
+      "forecast": "3.2%",
+      "previous": "2.9%"
     }
   ]
 };
