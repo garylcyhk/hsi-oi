@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-24 11:13",
+  "asOf": "2026-12-25 11:02",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
@@ -170,7 +170,7 @@ window.FF_CAL = {
     },
     {
       "date": "2026-12-24",
-      "time": "09:05",
+      "time": "11:44",
       "ccy": "JPY",
       "impact": "high",
       "name": "BOJ Gov Ueda Speaks",
