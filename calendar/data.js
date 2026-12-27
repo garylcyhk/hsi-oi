@@ -1,5 +1,5 @@
 window.FF_CAL = {
-  "asOf": "2026-12-26 10:57",
+  "asOf": "2026-12-27 10:32",
   "tz": "HKT",
   "source": "https://www.forexfactory.com/calendar",
   "sourceRange": "https://www.forexfactory.com/calendar?week=this",
