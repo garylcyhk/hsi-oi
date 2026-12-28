@@ -4,9 +4,9 @@
    Missing feeds stay empty with 未能核實／未更新. Never invents walls or prices.
 */
 window.MORNING_BRIEF = {
-  "asOf": "2026-12-25 15:32",
-  "sessionDate": "2026-12-25",
-  "usSessionDate": "2026-12-24",
+  "asOf": "2026-12-28 15:55",
+  "sessionDate": "2026-12-28",
+  "usSessionDate": "2026-12-25",
   "expectedOiDate": "2026-12-24",
   "tz": "HKT",
   "title": "香港早晨 · 美股收市／小恒早盤",
